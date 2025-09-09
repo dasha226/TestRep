@@ -21,5 +21,10 @@ namespace laba3._1
         {
             MessageBox.Show("ДЕБИЛЫ");
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("ДАЙ БОГ ЗАРАБОТАЕТ!!");
+        }
     }
 }
